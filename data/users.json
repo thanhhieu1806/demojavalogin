@@ -1,0 +1,35 @@
+[
+  {
+    "id": 1,
+    "email": "admin@example.com",
+    "username": "admin",
+    "password": "e86f78a8a3caf0b60d8e74e5942aa6d86dc150cd3c03338aef25b7d2d7e3acc7",
+    "createdDate": "2026-04-21T16:03:52.9440612",
+    "updatedDate": "2026-04-21T16:03:52.9440612",
+    "counterLogin": 0,
+    "status": "ACT",
+    "role": "ADMIN"
+  },
+  {
+    "id": 2,
+    "email": "user1@example.com",
+    "username": "user1",
+    "password": "3e7c19576488862816f13b512cacf3e4ba97dd97243ea0bd6a2ad1642d86ba72",
+    "createdDate": "2026-04-21T16:03:52.945327",
+    "updatedDate": "2026-04-21T16:03:52.945327",
+    "counterLogin": 0,
+    "status": "ACT",
+    "role": "USER"
+  },
+  {
+    "id": 3,
+    "email": "viewer@example.com",
+    "username": "viewer",
+    "password": "06470f816c6846a98c2a79c2ce2cfa4fcb4ad935a8e4252065e99370ec119e0c",
+    "createdDate": "2026-04-21T16:03:52.945327",
+    "updatedDate": "2026-04-21T16:03:52.945327",
+    "counterLogin": 0,
+    "status": "ACT",
+    "role": "VIEWER"
+  }
+]
